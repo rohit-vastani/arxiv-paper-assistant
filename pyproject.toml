@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Chat with arXiv papers: search, add, and ask questions with page-cited answers"
 readme = "README.md"
 authors = [
-    { name = "Rohit Vastani", email = "rohitvastani8626@gmail.com" }
+    { name = "Rohit Vastani", email = "example@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
